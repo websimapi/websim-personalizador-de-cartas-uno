@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personalizador de Cartas UNO</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Personalizador de Cartas UNO</h1>
+        
+        <div class="card-creator">
+            <div class="color-selection">
+                <label>Color de la Carta:</label>
+                <div class="color-options">
+                    <button class="color-btn" data-color="red">Rojo</button>
+                    <button class="color-btn" data-color="blue">Azul</button>
+                    <button class="color-btn" data-color="green">Verde</button>
+                    <button class="color-btn" data-color="yellow">Amarillo</button>
+                    <button class="color-btn" data-color="black">Negro</button>
+                </div>
+            </div>
+
+            <div class="type-selection">
+                <label>Tipo de Carta:</label>
+                <div class="type-options">
+                    <button class="type-btn" data-type="number">Número</button>
+                    <button class="type-btn" data-type="action">Acción</button>
+                    <button class="type-btn" data-type="wild">Comodín</button>
+                </div>
+            </div>
+
+            <div class="number-input" style="display:none;">
+                <label>Número de la Carta:</label>
+                <input type="number" min="0" max="9" class="number-selector">
+            </div>
+
+            <div class="action-input" style="display:none;">
+                <label>Tipo de Acción:</label>
+                <select class="action-selector">
+                    <option value="skip">Saltar</option>
+                    <option value="reverse">Reversa</option>
+                    <option value="draw2">+2</option>
+                </select>
+            </div>
+
+            <div class="wild-input" style="display:none;">
+                <label>Tipo de Comodín:</label>
+                <select class="wild-selector">
+                    <option value="wild">Comodín</option>
+                    <option value="draw4">+4</option>
+                </select>
+            </div>
+
+            <div class="preview-area">
+                <div class="card-preview">
+                    <div class="card-inner">
+                        <div class="card-content"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="actions">
+                <button id="create-card">Crear Carta</button>
+                <button id="reset-card">Reiniciar</button>
+            </div>
+        </div>
+
+        <div class="custom-deck">
+            <h2>Cartas Personalizadas</h2>
+            <div id="custom-cards-container"></div>
+            <button id="print-cards" style="margin-top: 20px;">Imprimir Cartas</button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script type="module" src="script.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
